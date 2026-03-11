@@ -1,0 +1,24 @@
+# CODEOWNERS
+# Each line defines a file pattern and the owner(s) responsible for reviewing PRs
+# that touch those files. Owners are automatically requested as reviewers.
+#
+# Syntax: <pattern> <owner> [<owner2> ...]
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# ── Global default owner ─────────────────────────────────────────────
+# All files not matched below fall to the project owner
+* @<YOUR-GITHUB-USERNAME>
+
+# ── Core source code ─────────────────────────────────────────────────
+/src/                   @laurentancheta
+/tests/                 @laurentancheta
+/frontend/              @laurentancheta
+
+# ── Infrastructure & CI/CD ────────────────────────────────────────────
+# Extra scrutiny on infra changes — always require owner review
+/infra/                 @laurentancheta
+/.github/workflows/     @laurentancheta
+
+# ── Documentation ────────────────────────────────────────────────────
+/docs/                  @laurentancheta
+/ops/                   @laurentancheta
